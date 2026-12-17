@@ -2,7 +2,7 @@
 
 # PXL Weather
 
-[Скачать подписанный APK](https://github.com/kakixc/PXL-Weather/releases/download/v2.7/PXL-Weather-2.7.apk) · [Все версии](https://github.com/kakixc/PXL-Weather/releases)
+[Скачать подписанный APK](https://raw.githubusercontent.com/kakixc/PXL-Weather/v2.7/PXL-Weather-2.7.apk) · [Все версии](https://github.com/kakixc/PXL-Weather/releases)
 
 Нативное приложение погоды для Android 8.0 и новее. Интерфейс на русском и английском языках.
 
