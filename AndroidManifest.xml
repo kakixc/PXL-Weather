@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="winter.flurry" android:versionCode="18" android:versionName="2.7">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <application android:label="PXL Weather" android:icon="@mipmap/pxl" android:roundIcon="@mipmap/pxl" android:allowBackup="false" android:theme="@style/Pxl">
+ <activity android:name=".WidgetForecast" android:theme="@style/WidgetLaunch" android:taskAffinity="winter.flurry.widget" android:excludeFromRecents="true" android:enableOnBackInvokedCallback="false" android:exported="false"/>
+ <activity android:name=".Cities" android:exported="false"/>
+ <activity android:name=".Library" android:exported="false"/>
+ <activity android:name=".Effects" android:exported="false"/>
+ <activity android:name=".Options" android:exported="false"/>
+ <activity android:name=".Main" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity>
+ <service android:name=".Storm" android:foregroundServiceType="specialUse" android:exported="false">
+ <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User started snowfall overlay"/>
+ </service>
+ <receiver android:name=".Tile" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/tile"/></receiver>
+ </application>
+</manifest>

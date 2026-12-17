@@ -1,0 +1,214 @@
+<resources>
+ <string name="pxl_snow" formatted="false">"Снег"</string>
+ <string name="pxl_weather" formatted="false">"По погоде"</string>
+ <string name="pxl_new_year" formatted="false">"Новый год"</string>
+ <string name="pxl_falling_leaves" formatted="false">"Листопад"</string>
+ <string name="pxl_rain" formatted="false">"Дождь"</string>
+ <string name="pxl_hail" formatted="false">"Град"</string>
+ <string name="pxl_summer" formatted="false">"Лето"</string>
+ <string name="pxl_image" formatted="false">"Картинка"</string>
+ <string name="pxl_replace_image" formatted="false">"Заменить картинку"</string>
+ <string name="pxl_choose_image" formatted="false">"Выбрать картинку"</string>
+ <string name="pxl_no_file_picker_is_available" formatted="false">"Нет приложения для выбора файлов"</string>
+ <string name="pxl_could_not_open_this_image_try_a_png" formatted="false">"Не удалось открыть изображение. Попробуйте PNG."</string>
+ <string name="pxl_settings" formatted="false">"←   Настройки"</string>
+ <string name="pxl_particles_overlay" formatted="false">"ЧАСТИЦЫ  /  ПОВЕРХ ПРИЛОЖЕНИЙ"</string>
+ <string name="pxl_effect" formatted="false">"ЭФФЕКТ"</string>
+ <string name="pxl_snowfall" formatted="false">"СНЕГОПАД"</string>
+ <string name="pxl_normal" formatted="false">"Обычный"</string>
+ <string name="pxl_slow" formatted="false">"Медленный"</string>
+ <string name="pxl_blizzard" formatted="false">"Метель"</string>
+ <string name="pxl_fall_speed" formatted="false">"СКОРОСТЬ ПАДЕНИЯ"</string>
+ <string name="pxl_fall_speed_alt" formatted="false">"Скорость падения"</string>
+ <string name="pxl_snow_shape" formatted="false">"ФОРМА СНЕГА"</string>
+ <string name="pxl_dots" formatted="false">"Точки"</string>
+ <string name="pxl_snowflakes" formatted="false">"Снежинки"</string>
+ <string name="pxl_ice" formatted="false">"Льдинки"</string>
+ <string name="pxl_choose_a_transparent_png_or_webp_a_copy" formatted="false">"PNG или WebP с прозрачным фоном. Копия хранится на телефоне."</string>
+ <string name="pxl_size" formatted="false">"РАЗМЕР"</string>
+ <string name="pxl_particle_size" formatted="false">"Размер частиц"</string>
+ <string name="pxl_scroll_through_the_hourly_forecast" formatted="false">"Прокрутка прогноза по часам"</string>
+ <string name="pxl_color_wheel_choose_hue_on_the_ring_satu" formatted="false">"Цветовой круг. Снаружи оттенок, внутри насыщенность и яркость."</string>
+ <string name="pxl_saved" formatted="false">"Сохранено · "</string>
+ <string name="pxl_could_not_save_this_preset_check_the_im" formatted="false">"Не удалось сохранить пресет. Проверьте картинку и свободное место."</string>
+ <string name="pxl_new_preset" formatted="false">"Новый пресет"</string>
+ <string name="pxl_save_your_current_effects_on_this_phone" formatted="false">"Сохраним текущие настройки эффектов на телефоне."</string>
+ <string name="pxl_preset_name" formatted="false">"Название пресета"</string>
+ <string name="pxl_cancel" formatted="false">"Отмена"</string>
+ <string name="pxl_save" formatted="false">"Сохранить"</string>
+ <string name="pxl_replace_preset" formatted="false">"Заменить пресет?"</string>
+ <string name="pxl_replace" formatted="false">"В «"</string>
+ <string name="pxl_with_your_current_effects" formatted="false">"» будут записаны текущие настройки эффектов."</string>
+ <string name="pxl_replace_alt" formatted="false">"Заменить"</string>
+ <string name="pxl_delete_preset" formatted="false">"Удалить пресет?"</string>
+ <string name="pxl_will_be_removed_your_current_settings_w" formatted="false">"» исчезнет из списка. Текущие настройки останутся."</string>
+ <string name="pxl_delete" formatted="false">"Удалить"</string>
+ <string name="pxl_could_not_delete_preset" formatted="false">"Не удалось удалить пресет"</string>
+ <string name="pxl_could_not_restore_the_image" formatted="false">"Не удалось восстановить изображение"</string>
+ <string name="pxl_applied" formatted="false">"Применён пресет «"</string>
+ <string name="pxl_my_presets" formatted="false">"МОИ ПРЕСЕТЫ"</string>
+ <string name="pxl_save_current_settings" formatted="false">"+   Сохранить текущие настройки"</string>
+ <string name="pxl_presets_include_particles_motion_snow_c" formatted="false">"Включают частицы, движение, сугробы, облака и экономию энергии. Город и приветствие сохраняются отдельно."</string>
+ <string name="pxl_some_presets_could_not_be_opened" formatted="false">"Не удалось прочитать некоторые пресеты."</string>
+ <string name="pxl_no_presets_yet" formatted="false">"Пока нет пресетов"</string>
+ <string name="pxl_customize_your_effects_and_save_them_he" formatted="false">"Настройте эффект и сохраните его здесь, чтобы потом включать одним нажатием."</string>
+ <string name="pxl_density" formatted="false">"  ·  Плотность "</string>
+ <string name="pxl_speed" formatted="false">"%  ·  Скорость "</string>
+ <string name="pxl_apply" formatted="false">"Применить"</string>
+ <string name="pxl_manage_preset" formatted="false">"Управление пресетом "</string>
+ <string name="pxl_clear" formatted="false">"Ясно"</string>
+ <string name="pxl_mostly_clear" formatted="false">"Малооблачно"</string>
+ <string name="pxl_partly_cloudy" formatted="false">"Переменная облачность"</string>
+ <string name="pxl_overcast" formatted="false">"Пасмурно"</string>
+ <string name="pxl_fog" formatted="false">"Туман"</string>
+ <string name="pxl_drizzle" formatted="false">"Морось"</string>
+ <string name="pxl_thunderstorm_with_hail" formatted="false">"Гроза с градом"</string>
+ <string name="pxl_thunderstorm" formatted="false">"Гроза"</string>
+ <string name="pxl_showers" formatted="false">"Ливень"</string>
+ <string name="pxl_nwind" formatted="false">"\nВетер "</string>
+ <string name="pxl_m_s_humidity" formatted="false">" м/с   ·   Влажность "</string>
+ <string name="pxl_your_city" formatted="false">"Ваш город"</string>
+ <string name="pxl_city_name" formatted="false">"Название города"</string>
+ <string name="pxl_updating_try_again_in_a_moment" formatted="false">"Идёт обновление. Попробуйте через секунду."</string>
+ <string name="pxl_enter_at_least_two_letters" formatted="false">"Введите хотя бы две буквы"</string>
+ <string name="pxl_show" formatted="false">"Показать"</string>
+ <string name="pxl_please_wait_for_the_update" formatted="false">"Дождитесь обновления"</string>
+ <string name="pxl_updating_forecast" formatted="false">"Обновляем прогноз…"</string>
+ <string name="pxl_city_not_found_try_a_different_name" formatted="false">"Город не найден. Попробуйте другое название."</string>
+ <string name="pxl_could_not_update_the_forecast_check_you" formatted="false">"Не удалось обновить прогноз. Проверьте сеть."</string>
+ <string name="pxl_select_city" formatted="false">"Выбрать город · "</string>
+ <string name="pxl_refresh_forecast" formatted="false">"Обновить прогноз"</string>
+ <string name="pxl_settings_alt" formatted="false">"Настройки"</string>
+ <string name="pxl_sun" formatted="false">"СОЛНЦЕ  /  "</string>
+ <string name="pxl_sunrise" formatted="false">"Восход"</string>
+ <string name="pxl_day_length" formatted="false">"Световой день"</string>
+ <string name="pxl_sunset" formatted="false">"Закат"</string>
+ <string name="pxl_weather_now" formatted="false">"ПОГОДА  /  СЕЙЧАС"</string>
+ <string name="pxl_where_are_you" formatted="false">"Где вы сейчас?"</string>
+ <string name="pxl_select_a_city_to_see_today_s_weather_an" formatted="false">"Выберите город для прогноза на сегодня и ближайшую неделю."</string>
+ <string name="pxl_choose_city" formatted="false">"Выбрать город"</string>
+ <string name="pxl_tap_the_arrow_to_refresh" formatted="false">"Нажмите на стрелку, чтобы обновить прогноз"</string>
+ <string name="pxl_data_from_open_meteo" formatted="false">"Данные Open-Meteo ↗"</string>
+ <string name="pxl_precipitation_possible" formatted="false">"Возможны осадки"</string>
+ <string name="pxl_no_precipitation_expected_in_the_next_2" formatted="false">"Осадки не ожидаются в ближайшие 24 часа"</string>
+ <string name="pxl_next_24_hours_up_to" formatted="false">"За 24 часа риск осадков до "</string>
+ <string name="pxl_precipitation" formatted="false">"Осадки"</string>
+ <string name="pxl_as_of" formatted="false">"Данные на "</string>
+ <string name="pxl_city_time" formatted="false">" · время города"</string>
+ <string name="pxl_local_time" formatted="false">"  ·  местное время"</string>
+ <string name="pxl_now" formatted="false">"●  СЕЙЧАС"</string>
+ <string name="pxl_feels_like" formatted="false">"Ощущается как "</string>
+ <string name="pxl_wind" formatted="false">"Ветер"</string>
+ <string name="pxl_m_s" formatted="false">" м/с"</string>
+ <string name="pxl_humidity" formatted="false">"Влажность"</string>
+ <string name="pxl_precip_24h" formatted="false">"Осадки 24 ч"</string>
+ <string name="pxl_up_to" formatted="false">"до "</string>
+ <string name="pxl_hourly_24_h" formatted="false">"ПО ЧАСАМ  /  24 Ч"</string>
+ <string name="pxl_next_24_hours" formatted="false">"БЛИЖАЙШИЕ 24 ЧАСА"</string>
+ <string name="pxl_now_alt" formatted="false">"Сейчас"</string>
+ <string name="pxl_nchance_of_precipitation" formatted="false">"\nВероятность осадков "</string>
+ <string name="pxl_7_days_low_high" formatted="false">"НА 7 ДНЕЙ    /    МИН · МАКС"</string>
+ <string name="pxl_today" formatted="false">"Сегодня"</string>
+ <string name="pxl_precipitation_alt" formatted="false">"   ·   Осадки за день "</string>
+ <string name="pxl_nsunrise" formatted="false">"\nВосход "</string>
+ <string name="pxl_sunset_alt" formatted="false">"   ·   Закат "</string>
+ <string name="pxl_particles" formatted="false">"Частицы  ·  "</string>
+ <string name="pxl_choose_a_city_for_your_forecast" formatted="false">"Введите город для прогноза"</string>
+ <string name="pxl_turn_off_effect" formatted="false">"Выключить эффект"</string>
+ <string name="pxl_show_over_apps" formatted="false">"Включить поверх приложений"</string>
+ <string name="pxl_home_screen" formatted="false">"ГЛАВНЫЙ ЭКРАН"</string>
+ <string name="pxl_compact_view" formatted="false">"Компактный вид"</string>
+ <string name="pxl_greeting" formatted="false">"Приветствие"</string>
+ <string name="pxl_delete_nickname" formatted="false">"Удалить ник"</string>
+ <string name="pxl_name" formatted="false">"Ник  ·  "</string>
+ <string name="pxl_delete_nickname_alt" formatted="false">"Удалить ник?"</string>
+ <string name="pxl_this_turns_off_the_greeting_your_preset" formatted="false">"Приветствие будет выключено. Пресеты сохранятся."</string>
+ <string name="pxl_weather_alt" formatted="false">"←   Погода"</string>
+ <string name="pxl_weather_alt_alt" formatted="false">"Погода"</string>
+ <string name="pxl_my_presets_alt" formatted="false">"Мои пресеты   →"</string>
+ <string name="pxl_particle_density" formatted="false">"ПЛОТНОСТЬ ЧАСТИЦ"</string>
+ <string name="pxl_particle_density_alt" formatted="false">"Плотность частиц"</string>
+ <string name="pxl_clouds_and_fog" formatted="false">"Облака и туман"</string>
+ <string name="pxl_motion" formatted="false">"ДВИЖЕНИЕ"</string>
+ <string name="pxl_power_saving" formatted="false">"Экономия энергии"</string>
+ <string name="pxl_expand_from_widget" formatted="false">"Раскрытие из виджета"</string>
+ <string name="pxl_fewer_particles_up_to_30_fps_four_direc" formatted="false">"Меньше частиц, до 30 кадров/с, четыре направления, без встряхивания и ореолов лампочек."</string>
+ <string name="pxl_tilt_and_shake" formatted="false">"Наклон и встряхивание"</string>
+ <string name="pxl_tilt_response" formatted="false">"ОТКЛИК НА НАКЛОН"</string>
+ <string name="pxl_smooth" formatted="false">"Плавно"</string>
+ <string name="pxl_balanced" formatted="false">"Баланс"</string>
+ <string name="pxl_fast" formatted="false">"Быстро"</string>
+ <string name="pxl_max" formatted="false">"Макс."</string>
+ <string name="pxl_turn_on_tilt_to_adjust_responsiveness" formatted="false">"Включите наклон, чтобы настроить отклик."</string>
+ <string name="pxl_power_saving_slows_down_sensor_updates" formatted="false">"В режиме экономии датчики опрашиваются реже. Выбранный отклик вернётся после отключения экономии."</string>
+ <string name="pxl_faster_response_uses_more_frequent_sens" formatted="false">"Чем быстрее отклик, тем чаще опрашиваются датчики. Это может увеличить расход заряда."</string>
+ <string name="pxl_snowdrifts" formatted="false">"СУГРОБЫ"</string>
+ <string name="pxl_prevent_snow_buildup" formatted="false">"Не накапливать снег"</string>
+ <string name="pxl_buildup_rate" formatted="false">"СКОРОСТЬ НАКОПЛЕНИЯ"</string>
+ <string name="pxl_buildup_rate_alt" formatted="false">"Скорость накопления"</string>
+ <string name="pxl_swipe_snow_away" formatted="false">"Смахивать снег пальцем"</string>
+ <string name="pxl_snowflake_button" formatted="false">"Кнопка со снежинкой"</string>
+ <string name="pxl_swipe_along_the_snow_the_edge_strip_rec" formatted="false">"Проведи вдоль сугроба. Полоса у края принимает касания вместо приложения. Если мешает жест «Домой», потяни за круглую снежинку или нажми на неё, чтобы убрать весь снег."</string>
+ <string name="pxl_turn_off_prevent_snow_buildup_to_swipe" formatted="false">"Чтобы смахивать сугробы, отключите «Не накапливать снег»."</string>
+ <string name="pxl_clear_snow" formatted="false">"Очистить снег"</string>
+ <string name="pxl_snow_cleared" formatted="false">"Сугробы убраны"</string>
+ <string name="pxl_widget_from_1_1" formatted="false">"ВИДЖЕТ  /  ОТ 1 × 1"</string>
+ <string name="pxl_add_to_home_screen" formatted="false">"Добавить на главный экран"</string>
+ <string name="pxl_open_your_home_screen_widget_picker_and" formatted="false">"Откройте виджеты на рабочем столе и выберите PXL Weather"</string>
+ <string name="pxl_lock_screen_if_your_lock_screen_editor" formatted="false">"Экран блокировки · Если в редакторе экрана блокировки доступны сторонние виджеты, выберите PXL Weather."</string>
+ <string name="pxl_weather_by_open_meteo" formatted="false">"Погода от Open-Meteo ↗"</string>
+ <string name="pxl_snow_white" formatted="false">"Снежный"</string>
+ <string name="pxl_ice_blue" formatted="false">"Ледяной"</string>
+ <string name="pxl_mint" formatted="false">"Мятный"</string>
+ <string name="pxl_lime" formatted="false">"Лаймовый"</string>
+ <string name="pxl_lavender" formatted="false">"Лавандовый"</string>
+ <string name="pxl_pink" formatted="false">"Розовый"</string>
+ <string name="pxl_gold" formatted="false">"Золотой"</string>
+ <string name="pxl_orange" formatted="false">"Апельсиновый"</string>
+ <string name="pxl_red" formatted="false">"Красный"</string>
+ <string name="pxl_raspberry" formatted="false">"Малиновый"</string>
+ <string name="pxl_violet" formatted="false">"Фиолетовый"</string>
+ <string name="pxl_blue" formatted="false">"Синий"</string>
+ <string name="pxl_particle_color" formatted="false">"ЦВЕТ ЧАСТИЦ"</string>
+ <string name="pxl_original" formatted="false">"Исходный"</string>
+ <string name="pxl_custom" formatted="false">"Свой цвет"</string>
+ <string name="pxl_edit_color" formatted="false">"Изменить цвет "</string>
+ <string name="pxl_choose_hue_on_the_ring_brightness_and_s" formatted="false">"Оттенок по кругу, яркость и насыщенность внутри"</string>
+ <string name="pxl_hex_color" formatted="false">"Цвет в формате HEX"</string>
+ <string name="pxl_enter_six_characters_e_g_ff5347" formatted="false">"Введите 6 знаков, например FF5347"</string>
+ <string name="pxl_done" formatted="false">"Готово"</string>
+ <string name="pxl_what_should_we_call_you" formatted="false">"Как к вам обращаться?"</string>
+ <string name="pxl_your_greeting_follows_your_phone_s_cloc" formatted="false">"Покажем приветствие по времени телефона. Ник хранится только на этом устройстве."</string>
+ <string name="pxl_enter_nickname" formatted="false">"Введите ник"</string>
+ <string name="pxl_skip" formatted="false">"Пропустить"</string>
+ <string name="pxl_enable" formatted="false">"Включить"</string>
+ <string name="pxl_percent" formatted="false">", в процентах"</string>
+ <string name="pxl_reset" formatted="false">"Сброс · "</string>
+ <string name="pxl_reset_alt" formatted="false">"Сбросить «"</string>
+ <string name="pxl_to" formatted="false">"» до "</string>
+ <string name="pxl_percent_alt" formatted="false">" процентов"</string>
+ <string name="pxl_pxl_weather_effect_on" formatted="false">"PXL Weather · эффект включён"</string>
+ <string name="pxl_turn_off" formatted="false">"Выключить"</string>
+ <string name="pxl_swipe_snow_away_alt" formatted="false">"Смахнуть снег"</string>
+ <string name="pxl_clear_snowdrift" formatted="false">"Убрать сугроб"</string>
+ <string name="cities_title">"Мои города"</string>
+ <string name="cities_search">"Найти"</string>
+ <string name="cities_empty">"Найдите город и выберите его в списке."</string>
+ <string name="cities_saved">"СОХРАНЁННЫЕ"</string>
+ <string name="cities_active">"Выбран"</string>
+ <string name="cities_remove">"Удалить город?"</string>
+ <string name="cities_confirm">"Город и его прогноз будут удалены с телефона."</string>
+ <string name="cities_searching">"Поиск…"</string>
+ <string name="cities_choose">"Выберите город"</string>
+ <string name="widget_glass">"Стекло"</string>
+ <string name="widget_all">"Один стиль для всех виджетов"</string>
+ <string name="pack_import">"Импорт"</string>
+ <string name="pack_all">"Экспорт всех"</string>
+ <string name="pack_export">"Экспорт"</string>
+ <string name="pack_done">"Пак сохранён"</string>
+ <string name="pack_added">"Добавлено пресетов"</string>
+ <string name="pack_invalid">"Не удалось открыть пак. Выберите ZIP-файл из PXL Weather."</string>
+ <string name="pack_failed">"Не удалось сохранить пак. Проверьте свободное место."</string>
+ <string name="pack_working">"Обработка пака…"</string>
+ <string name="pack_limit">"В один пак помещается до 100 пресетов."</string>
+</resources>

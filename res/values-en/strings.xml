@@ -1,0 +1,214 @@
+<resources>
+ <string name="pxl_snow" formatted="false">"Snow"</string>
+ <string name="pxl_weather" formatted="false">"Weather"</string>
+ <string name="pxl_new_year" formatted="false">"New Year"</string>
+ <string name="pxl_falling_leaves" formatted="false">"Falling leaves"</string>
+ <string name="pxl_rain" formatted="false">"Rain"</string>
+ <string name="pxl_hail" formatted="false">"Hail"</string>
+ <string name="pxl_summer" formatted="false">"Summer"</string>
+ <string name="pxl_image" formatted="false">"Image"</string>
+ <string name="pxl_replace_image" formatted="false">"Replace image"</string>
+ <string name="pxl_choose_image" formatted="false">"Choose image"</string>
+ <string name="pxl_no_file_picker_is_available" formatted="false">"No file picker is available"</string>
+ <string name="pxl_could_not_open_this_image_try_a_png" formatted="false">"Could not open this image. Try a PNG."</string>
+ <string name="pxl_settings" formatted="false">"←   Settings"</string>
+ <string name="pxl_particles_overlay" formatted="false">"PARTICLES  /  OVERLAY"</string>
+ <string name="pxl_effect" formatted="false">"EFFECT"</string>
+ <string name="pxl_snowfall" formatted="false">"SNOWFALL"</string>
+ <string name="pxl_normal" formatted="false">"Normal"</string>
+ <string name="pxl_slow" formatted="false">"Slow"</string>
+ <string name="pxl_blizzard" formatted="false">"Blizzard"</string>
+ <string name="pxl_fall_speed" formatted="false">"FALL SPEED"</string>
+ <string name="pxl_fall_speed_alt" formatted="false">"Fall speed"</string>
+ <string name="pxl_snow_shape" formatted="false">"SNOW SHAPE"</string>
+ <string name="pxl_dots" formatted="false">"Dots"</string>
+ <string name="pxl_snowflakes" formatted="false">"Snowflakes"</string>
+ <string name="pxl_ice" formatted="false">"Ice"</string>
+ <string name="pxl_choose_a_transparent_png_or_webp_a_copy" formatted="false">"Choose a transparent PNG or WebP. A copy stays on this phone."</string>
+ <string name="pxl_size" formatted="false">"SIZE"</string>
+ <string name="pxl_particle_size" formatted="false">"Particle size"</string>
+ <string name="pxl_scroll_through_the_hourly_forecast" formatted="false">"Scroll through the hourly forecast"</string>
+ <string name="pxl_color_wheel_choose_hue_on_the_ring_satu" formatted="false">"Color wheel. Choose hue on the ring, saturation and brightness inside."</string>
+ <string name="pxl_saved" formatted="false">"Saved · "</string>
+ <string name="pxl_could_not_save_this_preset_check_the_im" formatted="false">"Could not save this preset. Check the image and available storage."</string>
+ <string name="pxl_new_preset" formatted="false">"New preset"</string>
+ <string name="pxl_save_your_current_effects_on_this_phone" formatted="false">"Save your current effects on this phone."</string>
+ <string name="pxl_preset_name" formatted="false">"Preset name"</string>
+ <string name="pxl_cancel" formatted="false">"Cancel"</string>
+ <string name="pxl_save" formatted="false">"Save"</string>
+ <string name="pxl_replace_preset" formatted="false">"Replace preset?"</string>
+ <string name="pxl_replace" formatted="false">"Replace «"</string>
+ <string name="pxl_with_your_current_effects" formatted="false">"» with your current effects?"</string>
+ <string name="pxl_replace_alt" formatted="false">"Replace"</string>
+ <string name="pxl_delete_preset" formatted="false">"Delete preset?"</string>
+ <string name="pxl_will_be_removed_your_current_settings_w" formatted="false">"» will be removed. Your current settings will stay the same."</string>
+ <string name="pxl_delete" formatted="false">"Delete"</string>
+ <string name="pxl_could_not_delete_preset" formatted="false">"Could not delete preset"</string>
+ <string name="pxl_could_not_restore_the_image" formatted="false">"Could not restore the image"</string>
+ <string name="pxl_applied" formatted="false">"Applied «"</string>
+ <string name="pxl_my_presets" formatted="false">"MY PRESETS"</string>
+ <string name="pxl_save_current_settings" formatted="false">"+   Save current settings"</string>
+ <string name="pxl_presets_include_particles_motion_snow_c" formatted="false">"Presets include particles, motion, snow, clouds and power saving. Your city and greeting are separate."</string>
+ <string name="pxl_some_presets_could_not_be_opened" formatted="false">"Some presets could not be opened."</string>
+ <string name="pxl_no_presets_yet" formatted="false">"No presets yet"</string>
+ <string name="pxl_customize_your_effects_and_save_them_he" formatted="false">"Customize your effects and save them here to apply them in one tap."</string>
+ <string name="pxl_density" formatted="false">"  ·  Density "</string>
+ <string name="pxl_speed" formatted="false">"%  ·  Speed "</string>
+ <string name="pxl_apply" formatted="false">"Apply"</string>
+ <string name="pxl_manage_preset" formatted="false">"Manage preset "</string>
+ <string name="pxl_clear" formatted="false">"Clear"</string>
+ <string name="pxl_mostly_clear" formatted="false">"Mostly clear"</string>
+ <string name="pxl_partly_cloudy" formatted="false">"Partly cloudy"</string>
+ <string name="pxl_overcast" formatted="false">"Overcast"</string>
+ <string name="pxl_fog" formatted="false">"Fog"</string>
+ <string name="pxl_drizzle" formatted="false">"Drizzle"</string>
+ <string name="pxl_thunderstorm_with_hail" formatted="false">"Thunderstorm with hail"</string>
+ <string name="pxl_thunderstorm" formatted="false">"Thunderstorm"</string>
+ <string name="pxl_showers" formatted="false">"Showers"</string>
+ <string name="pxl_nwind" formatted="false">"\nWind "</string>
+ <string name="pxl_m_s_humidity" formatted="false">" m/s   ·   Humidity "</string>
+ <string name="pxl_your_city" formatted="false">"Your city"</string>
+ <string name="pxl_city_name" formatted="false">"City name"</string>
+ <string name="pxl_updating_try_again_in_a_moment" formatted="false">"Updating. Try again in a moment."</string>
+ <string name="pxl_enter_at_least_two_letters" formatted="false">"Enter at least two letters"</string>
+ <string name="pxl_show" formatted="false">"Show"</string>
+ <string name="pxl_please_wait_for_the_update" formatted="false">"Please wait for the update"</string>
+ <string name="pxl_updating_forecast" formatted="false">"Updating forecast…"</string>
+ <string name="pxl_city_not_found_try_a_different_name" formatted="false">"City not found. Try a different name."</string>
+ <string name="pxl_could_not_update_the_forecast_check_you" formatted="false">"Could not update the forecast. Check your connection."</string>
+ <string name="pxl_select_city" formatted="false">"Select city · "</string>
+ <string name="pxl_refresh_forecast" formatted="false">"Refresh forecast"</string>
+ <string name="pxl_settings_alt" formatted="false">"Settings"</string>
+ <string name="pxl_sun" formatted="false">"SUN  /  "</string>
+ <string name="pxl_sunrise" formatted="false">"Sunrise"</string>
+ <string name="pxl_day_length" formatted="false">"Day length"</string>
+ <string name="pxl_sunset" formatted="false">"Sunset"</string>
+ <string name="pxl_weather_now" formatted="false">"WEATHER  /  NOW"</string>
+ <string name="pxl_where_are_you" formatted="false">"Where are you?"</string>
+ <string name="pxl_select_a_city_to_see_today_s_weather_an" formatted="false">"Select a city to see today\'s weather and the weekly forecast."</string>
+ <string name="pxl_choose_city" formatted="false">"Choose city"</string>
+ <string name="pxl_tap_the_arrow_to_refresh" formatted="false">"Tap the arrow to refresh"</string>
+ <string name="pxl_data_from_open_meteo" formatted="false">"Data from Open-Meteo ↗"</string>
+ <string name="pxl_precipitation_possible" formatted="false">"Precipitation possible"</string>
+ <string name="pxl_no_precipitation_expected_in_the_next_2" formatted="false">"No precipitation expected in the next 24 hours"</string>
+ <string name="pxl_next_24_hours_up_to" formatted="false">"Next 24 hours · up to "</string>
+ <string name="pxl_precipitation" formatted="false">"Precipitation"</string>
+ <string name="pxl_as_of" formatted="false">"As of "</string>
+ <string name="pxl_city_time" formatted="false">" · city time"</string>
+ <string name="pxl_local_time" formatted="false">"  ·  local time"</string>
+ <string name="pxl_now" formatted="false">"●  NOW"</string>
+ <string name="pxl_feels_like" formatted="false">"Feels like "</string>
+ <string name="pxl_wind" formatted="false">"Wind"</string>
+ <string name="pxl_m_s" formatted="false">" m/s"</string>
+ <string name="pxl_humidity" formatted="false">"Humidity"</string>
+ <string name="pxl_precip_24h" formatted="false">"Precip. 24h"</string>
+ <string name="pxl_up_to" formatted="false">"up to "</string>
+ <string name="pxl_hourly_24_h" formatted="false">"HOURLY  /  24 H"</string>
+ <string name="pxl_next_24_hours" formatted="false">"NEXT 24 HOURS"</string>
+ <string name="pxl_now_alt" formatted="false">"Now"</string>
+ <string name="pxl_nchance_of_precipitation" formatted="false">"\nChance of precipitation "</string>
+ <string name="pxl_7_days_low_high" formatted="false">"7 DAYS    /    LOW · HIGH"</string>
+ <string name="pxl_today" formatted="false">"Today"</string>
+ <string name="pxl_precipitation_alt" formatted="false">"   ·   Daily precipitation "</string>
+ <string name="pxl_nsunrise" formatted="false">"\nSunrise "</string>
+ <string name="pxl_sunset_alt" formatted="false">"   ·   Sunset "</string>
+ <string name="pxl_particles" formatted="false">"Particles  ·  "</string>
+ <string name="pxl_choose_a_city_for_your_forecast" formatted="false">"Choose a city for your forecast"</string>
+ <string name="pxl_turn_off_effect" formatted="false">"Turn off effect"</string>
+ <string name="pxl_show_over_apps" formatted="false">"Show over apps"</string>
+ <string name="pxl_home_screen" formatted="false">"HOME SCREEN"</string>
+ <string name="pxl_compact_view" formatted="false">"Compact view"</string>
+ <string name="pxl_greeting" formatted="false">"Greeting"</string>
+ <string name="pxl_delete_nickname" formatted="false">"Delete nickname"</string>
+ <string name="pxl_name" formatted="false">"Name  ·  "</string>
+ <string name="pxl_delete_nickname_alt" formatted="false">"Delete nickname?"</string>
+ <string name="pxl_this_turns_off_the_greeting_your_preset" formatted="false">"This turns off the greeting. Your presets will stay saved."</string>
+ <string name="pxl_weather_alt" formatted="false">"←   Weather"</string>
+ <string name="pxl_weather_alt_alt" formatted="false">"Weather"</string>
+ <string name="pxl_my_presets_alt" formatted="false">"My presets   →"</string>
+ <string name="pxl_particle_density" formatted="false">"PARTICLE DENSITY"</string>
+ <string name="pxl_particle_density_alt" formatted="false">"Particle density"</string>
+ <string name="pxl_clouds_and_fog" formatted="false">"Clouds and fog"</string>
+ <string name="pxl_motion" formatted="false">"MOTION"</string>
+ <string name="pxl_power_saving" formatted="false">"Power saving"</string>
+ <string name="pxl_expand_from_widget" formatted="false">"Expand from widget"</string>
+ <string name="pxl_fewer_particles_up_to_30_fps_four_direc" formatted="false">"Fewer particles, up to 30 fps, four directions, no shake or light halos."</string>
+ <string name="pxl_tilt_and_shake" formatted="false">"Tilt and shake"</string>
+ <string name="pxl_tilt_response" formatted="false">"TILT RESPONSE"</string>
+ <string name="pxl_smooth" formatted="false">"Smooth"</string>
+ <string name="pxl_balanced" formatted="false">"Balanced"</string>
+ <string name="pxl_fast" formatted="false">"Fast"</string>
+ <string name="pxl_max" formatted="false">"Max"</string>
+ <string name="pxl_turn_on_tilt_to_adjust_responsiveness" formatted="false">"Turn on tilt to adjust responsiveness."</string>
+ <string name="pxl_power_saving_slows_down_sensor_updates" formatted="false">"Power saving slows down sensor updates. Turn it off to restore your selected response."</string>
+ <string name="pxl_faster_response_uses_more_frequent_sens" formatted="false">"Faster response uses more frequent sensor updates and may drain the battery faster."</string>
+ <string name="pxl_snowdrifts" formatted="false">"SNOWDRIFTS"</string>
+ <string name="pxl_prevent_snow_buildup" formatted="false">"Prevent snow buildup"</string>
+ <string name="pxl_buildup_rate" formatted="false">"BUILDUP RATE"</string>
+ <string name="pxl_buildup_rate_alt" formatted="false">"Buildup rate"</string>
+ <string name="pxl_swipe_snow_away" formatted="false">"Swipe snow away"</string>
+ <string name="pxl_snowflake_button" formatted="false">"Snowflake button"</string>
+ <string name="pxl_swipe_along_the_snow_the_edge_strip_rec" formatted="false">"Swipe along the snow. The edge strip receives touches while snow is lying there. If the Home gesture gets in the way, drag the snowflake or tap it to clear all snow."</string>
+ <string name="pxl_turn_off_prevent_snow_buildup_to_swipe" formatted="false">"Turn off “Prevent snow buildup” to swipe snow away."</string>
+ <string name="pxl_clear_snow" formatted="false">"Clear snow"</string>
+ <string name="pxl_snow_cleared" formatted="false">"Snow cleared"</string>
+ <string name="pxl_widget_from_1_1" formatted="false">"WIDGET  /  FROM 1 × 1"</string>
+ <string name="pxl_add_to_home_screen" formatted="false">"Add to home screen"</string>
+ <string name="pxl_open_your_home_screen_widget_picker_and" formatted="false">"Open your home screen widget picker and choose PXL Weather"</string>
+ <string name="pxl_lock_screen_if_your_lock_screen_editor" formatted="false">"Lock screen · If your lock screen editor supports third-party widgets, select PXL Weather."</string>
+ <string name="pxl_weather_by_open_meteo" formatted="false">"Weather by Open-Meteo ↗"</string>
+ <string name="pxl_snow_white" formatted="false">"Snow white"</string>
+ <string name="pxl_ice_blue" formatted="false">"Ice blue"</string>
+ <string name="pxl_mint" formatted="false">"Mint"</string>
+ <string name="pxl_lime" formatted="false">"Lime"</string>
+ <string name="pxl_lavender" formatted="false">"Lavender"</string>
+ <string name="pxl_pink" formatted="false">"Pink"</string>
+ <string name="pxl_gold" formatted="false">"Gold"</string>
+ <string name="pxl_orange" formatted="false">"Orange"</string>
+ <string name="pxl_red" formatted="false">"Red"</string>
+ <string name="pxl_raspberry" formatted="false">"Raspberry"</string>
+ <string name="pxl_violet" formatted="false">"Violet"</string>
+ <string name="pxl_blue" formatted="false">"Blue"</string>
+ <string name="pxl_particle_color" formatted="false">"PARTICLE COLOR"</string>
+ <string name="pxl_original" formatted="false">"Original"</string>
+ <string name="pxl_custom" formatted="false">"Custom"</string>
+ <string name="pxl_edit_color" formatted="false">"Edit color "</string>
+ <string name="pxl_choose_hue_on_the_ring_brightness_and_s" formatted="false">"Choose hue on the ring, brightness and saturation inside"</string>
+ <string name="pxl_hex_color" formatted="false">"HEX color"</string>
+ <string name="pxl_enter_six_characters_e_g_ff5347" formatted="false">"Enter six characters, e.g. FF5347"</string>
+ <string name="pxl_done" formatted="false">"Done"</string>
+ <string name="pxl_what_should_we_call_you" formatted="false">"What should we call you?"</string>
+ <string name="pxl_your_greeting_follows_your_phone_s_cloc" formatted="false">"Your greeting follows your phone’s clock. Your nickname stays on this device."</string>
+ <string name="pxl_enter_nickname" formatted="false">"Enter nickname"</string>
+ <string name="pxl_skip" formatted="false">"Skip"</string>
+ <string name="pxl_enable" formatted="false">"Enable"</string>
+ <string name="pxl_percent" formatted="false">", percent"</string>
+ <string name="pxl_reset" formatted="false">"Reset · "</string>
+ <string name="pxl_reset_alt" formatted="false">"Reset «"</string>
+ <string name="pxl_to" formatted="false">"» to "</string>
+ <string name="pxl_percent_alt" formatted="false">" percent"</string>
+ <string name="pxl_pxl_weather_effect_on" formatted="false">"PXL Weather · Effect on"</string>
+ <string name="pxl_turn_off" formatted="false">"Turn off"</string>
+ <string name="pxl_swipe_snow_away_alt" formatted="false">"Swipe snow away"</string>
+ <string name="pxl_clear_snowdrift" formatted="false">"Clear snowdrift"</string>
+ <string name="cities_title">"My cities"</string>
+ <string name="cities_search">"Search"</string>
+ <string name="cities_empty">"Search for a city and select a result to save it."</string>
+ <string name="cities_saved">"SAVED CITIES"</string>
+ <string name="cities_active">"Selected"</string>
+ <string name="cities_remove">"Remove city?"</string>
+ <string name="cities_confirm">"This city and its forecast will be removed from this phone."</string>
+ <string name="cities_searching">"Searching…"</string>
+ <string name="cities_choose">"Select a city"</string>
+ <string name="widget_glass">"Glass"</string>
+ <string name="widget_all">"One style for all widgets"</string>
+ <string name="pack_import">"Import"</string>
+ <string name="pack_all">"Export all"</string>
+ <string name="pack_export">"Export"</string>
+ <string name="pack_done">"Pack saved"</string>
+ <string name="pack_added">"Presets added"</string>
+ <string name="pack_invalid">"Could not read pack. Choose a ZIP file exported by PXL Weather."</string>
+ <string name="pack_failed">"Could not save pack. Check free space."</string>
+ <string name="pack_working">"Processing pack…"</string>
+ <string name="pack_limit">"A pack can contain up to 100 presets."</string>
+</resources>

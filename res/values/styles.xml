@@ -1,0 +1,19 @@
+<resources>
+<style name="Pxl" parent="@android:style/Theme.Material.NoActionBar">
+ <item name="android:windowBackground">#090909</item>
+ <item name="android:colorAccent">#FF5048</item>
+ <item name="android:statusBarColor">#090909</item>
+ <item name="android:navigationBarColor">#090909</item>
+</style>
+<style name="PanelMotion"><item name="android:windowEnterAnimation">@anim/rise</item><item name="android:windowExitAnimation">@anim/sink</item></style>
+<style name="WidgetLaunch" parent="Pxl">
+ <item name="android:windowIsTranslucent">true</item>
+ <item name="android:windowBackground">@android:color/transparent</item>
+ <item name="android:windowDisablePreview">true</item>
+ <item name="android:windowAnimationStyle">@null</item>
+ <item name="android:backgroundDimEnabled">false</item>
+ <item name="android:statusBarColor">@android:color/transparent</item>
+ <item name="android:navigationBarColor">@android:color/transparent</item>
+</style>
+</resources>
+
